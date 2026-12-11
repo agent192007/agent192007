@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="288" viewBox="0 0 1080 288" role="img" aria-labelledby="title desc">
+  <title id="title">Pranesh S.</title>
+  <desc id="desc">Embedded systems, local-first software, and Linux. A blueprint shows a touchscreen wired to a network of smart home devices.</desc>
+  <defs>
+    <linearGradient id="bg" x2="100%" y2="100%"><stop stop-color="#121624"/><stop offset="1" stop-color="#092A29"/></linearGradient>
+    <linearGradient id="line"><stop stop-color="#75F1CF"/><stop offset="1" stop-color="#ACA6FC"/></linearGradient>
+    <pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0V25" fill="none" stroke="#50948A" stroke-opacity=".23"/></pattern>
+    <clipPath id="frame"><rect x="1" y="1" width="1078" height="286" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1080" height="288" fill="url(#bg)"/>
+    <path d="M689 0H1080V288H575Z" fill="url(#grid)"/>
+    <path d="M689 0 575 288" fill="none" stroke="#75F1CF" stroke-opacity=".28"/>
+    <path d="M59 65V43h39m922 180v22h-39" fill="none" stroke="#75F1CF" stroke-opacity=".65" stroke-width="2"/>
+    <g font-family="Segoe UI, Arial, sans-serif">
+      <text x="58" y="146" fill="#F3F8FC" font-size="76" font-weight="700" letter-spacing="-3">Pranesh S.</text>
+      <text x="63" y="191" fill="#B5CBD5" font-size="25">Embedded systems · Local-first software · Linux</text>
+    </g>
+    <path d="M63 231h156" stroke="url(#line)" stroke-width="3" stroke-linecap="round"/>
+    <g fill="none" stroke="#71ECCB" stroke-width="2">
+      <path d="M680 82h52l42 36m-94 88h52l42-36m132-52 42-36h52m-94 88 42 36h52"/>
+      <path d="M840 49v39m0 112v39" stroke-opacity=".7" stroke-dasharray="4 5"/>
+      <circle cx="680" cy="82" r="6" fill="#113630"/><circle cx="680" cy="206" r="6" fill="#113630"/>
+      <circle cx="1000" cy="82" r="6" fill="#113630"/><circle cx="1000" cy="206" r="6" fill="#113630"/>
+      <circle cx="840" cy="49" r="4" fill="#71ECCB"/><circle cx="840" cy="239" r="4" fill="#71ECCB"/>
+    </g>
+    <rect x="766" y="86" width="148" height="116" rx="15" fill="#0E2028" stroke="#71ECCB" stroke-width="2"/>
+    <rect x="778" y="98" width="124" height="92" rx="9" fill="#1A323C" stroke="#45616B"/>
+    <rect x="789" y="111" width="47" height="28" rx="6" fill="#72E9CA"/><rect x="844" y="111" width="47" height="28" rx="6" fill="#3D5669"/>
+    <rect x="789" y="148" width="47" height="28" rx="6" fill="#3D5669"/><rect x="844" y="148" width="47" height="28" rx="6" fill="#AAA7FC"/>
+    <path d="M801 125h15m40 0h15m-70 37h15m40 0h15" fill="none" stroke="#132A33" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <rect x="1" y="1" width="1078" height="286" rx="22" fill="none" stroke="#426C71" stroke-width="2"/>
+</svg>
